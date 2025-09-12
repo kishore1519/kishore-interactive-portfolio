@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kishore K | Portfolio</title>
+  <style>
+    /* ===== Reset & Fonts ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #e8f0fa; /* pastel gray-blue */
+      color: #333;
+    }
+
+    /* ===== Navigation ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #89c2d9; /* pastel electric blue */
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #1b4965;
+    }
+
+    /* ===== Sections ===== */
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 2rem;
+    }
+
+    #home {
+      flex-direction: column;
+      background: #caf0f8; /* light pastel blue */
+      text-align: center;
+    }
+
+    #home h1 {
+      font-size: 3rem;
+      color: #1b4965;
+    }
+
+    #home p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    #about {
+      background: #edf2f4;
+      text-align: center;
+      padding: 3rem 6rem;
+      line-height: 1.8;
+      border-radius: 15px;
+    }
+
+    #projects {
+      background: #f8f9fa;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .card {
+      background: #89c2d9;
+      color: white;
+      padding: 2rem;
+      border-radius: 15px;
+      max-width: 600px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    #contact {
+      background: #edf2f4;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      border: 2px solid #89c2d9;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 0.8rem;
+      background: #1b4965;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #073b4c;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      #about {
+        padding: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ===== Home Section ===== -->
+  <section id="home">
+    <h1>Kishore K</h1>
+    <p>Exploring the world of Data Science</p>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about">
+    <div>
+      <h2>About Me</h2>
+      <p>
+        I'm a passionate and highly motivated student with a strong background in education. 
+        I have a keen interest in diving into diverse projects and have successfully completed several impactful works. 
+        One of my key accomplishments includes developing a diabetes progression analyzer. 
+        This project provided me with invaluable experience in data analysis and machine learning, 
+        allowing me to create a tool that offers insightful analysis of diabetic patient data.
+      </p>
+      <p>
+        Beyond my academic and technical pursuits, I'm a big believer in a balanced life. 
+        When I'm not immersed in a new project, you can find me on the badminton court, enjoying a good game. 
+        This blend of focused project work and a love for sports helps me maintain a dynamic and well-rounded perspective, 
+        ensuring I'm always ready for the next challenge.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Diabetes Progression Analyzer</h3>
+      <p>
+        Developed a machine learning model using Python to accurately predict the onset of diabetes. 
+        This project involved in-depth data analysis and model training to identify key health indicators and risk factors. 
+        The analyzer provides a robust, predictive tool for early detection, offering valuable insights that can inform proactive patient care and health management. 
+        This work demonstrates my expertise in data science and my commitment to leveraging technology for real-world health solutions.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Heart Disease Recognition System</h3>
+      <p>
+        Spearheaded the development of an advanced predictive model to accurately recognize heart disease. 
+        Utilizing Python and a comprehensive dataset, I engineered a robust machine learning system capable of identifying potential heart conditions from a range of clinical data points. 
+        This project's primary goal was to create a tool for early detection, offering crucial insights that can aid healthcare professionals in making timely, life-saving interventions. 
+        The work showcases my proficiency in complex data analysis and my passion for applying computational skills to solve critical health challenges, 
+        demonstrating a commitment to creating impactful, real-world solutions.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <h2>Connect With Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
